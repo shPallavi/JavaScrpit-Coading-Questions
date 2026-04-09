@@ -21,20 +21,12 @@ console.log(reverseString("Pallavi"));
 const newResult = (str) => [...str].reverse().join("");
 console.log(newResult("Kunal"));
 
-// // function stringNum(str) {
-// //   let result = "";
-// //   for (let i = str.length - 1; i >= 0; i--) {
-// //     result += str[i];
-// //   }
-// //   return result;
-// // }
-// // console.log(stringNum("World"));
+function strReve(str) {
+  let result = "";
+  for (let i = str.length - 1; i >= 0; i--) {
+    result += str[i];
+  }
+  return result;
+}
 
-// function arrayNum(str) {
-//   let result = "";
-//   for (let i = str.length - 1; i >= 0; i--) {
-//     result += str[i];
-//   }
-//   return result;
-// }
-// console.log(arrayNum("Gapp"));
+console.log(strReve("Geeta"));

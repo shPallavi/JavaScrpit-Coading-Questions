@@ -3,6 +3,12 @@
 // input : [5, 6, 7]
 // output : [ 6, 7 ]
 
+let arr2 = [5, 6, 7];
+arr2.shift(0);
+console.log(arr2);
+arr2.splice(0, 1);
+console.log(arr2);
+
 let arr = [5, 6, 7];
 console.log(arr.slice(1));
 
